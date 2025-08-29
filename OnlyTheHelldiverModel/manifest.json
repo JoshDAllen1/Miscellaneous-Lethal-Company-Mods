@@ -1,0 +1,11 @@
+{
+    "name": "OnlyTheHelldiverModel",
+    "version_number": "1.0.0",
+    "website_url": "",
+    "description": "Adds only the basic Helldiver suit from HelldiversModelsSuits to Lethal Company, credit to The Helldivers Archive Discord for the models and textures and to Namirus, the creator of HelldiversModelsSuits",
+    "dependencies": [
+		"x753-More_Suits-1.4.0",
+        "BepInEx-BepInExPack-5.4.2100",
+		"BunyaPineTree-ModelReplacementAPI-2.3.1"
+    ]
+}

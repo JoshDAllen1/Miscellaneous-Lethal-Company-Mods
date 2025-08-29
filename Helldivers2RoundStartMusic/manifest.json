@@ -1,0 +1,11 @@
+{
+    "name": "Helldivers_Starting_Music",
+    "version_number": "1.0.0",
+    "website_url": "",
+    "description": "Plays the Helldivers Dive theme when landing on a moon while keeping the dynamic spatial audio",
+    "dependencies": [
+        "BepInEx-BepInExPack-5.4.2100",
+        "no00ob-LCSoundTool-1.2.2",
+        "Clementinise-CustomSounds-1.2.1"
+    ]
+}
